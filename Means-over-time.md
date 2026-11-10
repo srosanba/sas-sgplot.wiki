@@ -1,0 +1,1 @@
+Commonly used for lb, vs, eg, and efficacy data.
