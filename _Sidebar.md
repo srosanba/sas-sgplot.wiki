@@ -1,6 +1,7 @@
 #### Core Figures
 * [[Spaghetti]]
 * [[Vbox]]
+* [[Means over time]]
 * [[eDish]]
 * [[Forest]]
 
