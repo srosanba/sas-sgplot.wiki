@@ -1,8 +1,8 @@
-##### Core Figures
+#### Core Figures
 * [[Spaghetti]]
 * [[Vbox]]
 * [[eDish]]
 * [[Forest]]
 
-##### Bits and Bobs
+#### Bits and Bobs
 * [[setuptlf]]
